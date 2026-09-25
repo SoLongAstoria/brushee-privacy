@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Brushee</title>
+<meta name="description" content="Terms of Service for Brushee (牙刷刷), a tooth-brushing coach for children aged 6–12.">
+<link rel="icon" href="icon.png">
+<style>
+  :root{
+    --mint:#43C2AC; --mint-lite:#7FE3CB; --mint-pale:#EEF7F1;
+    --coral:#FF8A6B; --ink:#0B2E2A; --body:#33514C;
+    --card:#FFFFFF; --line:#D8EBE3; --muted:#7C948E;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--mint-pale); color:var(--body);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+         "Hiragino Sans GB","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+  }
+  header{
+    background:linear-gradient(160deg,var(--mint-lite),var(--mint));
+    padding:44px 22px 38px; text-align:center; color:var(--ink);
+  }
+  header img{width:88px;height:88px;border-radius:22px;box-shadow:0 6px 20px rgba(11,46,42,.18)}
+  header h1{margin:16px 0 6px;font-size:30px;letter-spacing:-.4px}
+  header .sub{font-size:15px;opacity:.82;margin:0}
+  header .meta{font-size:13px;opacity:.72;margin-top:10px}
+  header .dev{font-size:13px;opacity:.72;margin-top:4px}
+  .lang{position:absolute;top:16px;right:18px;display:flex;gap:6px}
+  .lang button{
+    border:1px solid rgba(11,46,42,.25); background:rgba(255,255,255,.55);
+    color:var(--ink); border-radius:999px; padding:5px 13px; font-size:13px;
+    font-weight:600; cursor:pointer; font-family:inherit;
+  }
+  .lang button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:22px 24px; margin-bottom:14px;
+  }
+  h2{
+    font-size:17px; color:var(--ink); margin:0 0 10px;
+    display:flex; align-items:center; gap:9px; letter-spacing:-.2px;
+  }
+  h2 .n{
+    flex:none; width:26px;height:26px;border-radius:9px;background:var(--mint-pale);
+    color:var(--mint); font-size:13px; font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+  }
+  h3{font-size:14.5px;color:var(--ink);margin:16px 0 8px}
+  p{margin:0 0 11px}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 11px;padding-left:20px}
+  li{margin-bottom:6px}
+  strong{color:var(--ink)}
+  .hero{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--mint);
+    border-radius:16px; padding:18px 22px; margin-bottom:14px;
+  }
+  .hero p{font-size:17px;color:var(--ink);font-weight:600;margin:0}
+  table{width:100%;border-collapse:collapse;margin:4px 0 12px;font-size:14.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+  tr:last-child td{border-bottom:none}
+  a{color:var(--mint);text-decoration:none;border-bottom:1px solid rgba(67,194,172,.35)}
+  a:hover{border-bottom-color:var(--mint)}
+  .note{
+    font-size:14px; color:var(--body); background:#FFF6F2;
+    border:1px solid #FFD9CC; border-radius:14px; padding:16px 18px; margin-bottom:14px;
+  }
+  .note strong{color:#B4442A}
+  .todo{
+    background:#FFF9E6; border:1px solid #F0DCA0; border-radius:14px;
+    padding:14px 18px; margin-bottom:14px; font-size:14px; color:#7A5C12;
+  }
+  .todo strong{color:#7A5C12}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:0 18px 44px}
+  footer a{color:var(--muted)}
+  [hidden]{display:none!important}
+  @media (max-width:520px){
+    header{padding:36px 16px 30px}
+    header h1{font-size:25px}
+    section{padding:18px 17px}
+    .lang{top:12px;right:12px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="lang">
+    <button id="btn-en" aria-pressed="true" onclick="setLang('en')">EN</button>
+    <button id="btn-zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
+  </div>
+  <img src="icon.png" alt="Brushee">
+  <h1>Brushee · 牙刷刷</h1>
+  <p class="sub" id="hdr-sub">Terms of Service</p>
+  <p class="dev" id="hdr-dev">Published by SoLongAstoria · 由 SoLongAstoria 发布</p>
+  <p class="meta" id="hdr-meta">Last updated: 26 September 2026</p>
+</header>
+
+<main>
+  <!-- ============================== ENGLISH ============================== -->
+  <div id="lang-en">
+    <div class="hero">
+      <p>Brushee helps children brush their teeth properly. It is not a medical device.</p>
+    </div>
+
+    <section>
+      <h2><span class="n">1</span>What Brushee is</h2>
+      <p>Brushee is a tooth-brushing coach for children aged 6–12. It uses the front camera to follow the child's face and toothbrush and to guide them through a dentist-recommended brushing routine.</p>
+      <p>These terms are an agreement between you and the developer of Brushee ("we") covering your use of the app. By installing or using the app, you accept them. If you do not accept them, please uninstall the app.</p>
+      <p><strong>Brushee is meant to be set up and managed by a parent or guardian.</strong> If you are under the age required to enter a contract where you live, please have a parent or guardian review these terms with you.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">2</span>Not a medical device</h2>
+      <p><strong>Brushee is not a medical device.</strong> It provides general tooth-brushing guidance and does not diagnose, treat, cure or prevent any disease or condition.</p>
+      <p>It does not verify that teeth have been brushed clean. It guides <em>method</em> and visualises <em>coverage</em>; it cannot assess individual tooth surfaces. <strong>Always consult a dentist for any oral-health concern.</strong> Do not delay seeking professional advice because of anything the app shows you.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">3</span>Subscriptions</h2>
+
+      <h3>What you get</h3>
+      <p>A Brushee subscription unlocks the live camera-guided brushing features. Without an active subscription those features are unavailable, though the rest of the app (the progress report and settings) remains usable.</p>
+
+      <h3>Free trial</h3>
+      <p>If a free trial is offered, the length is shown in the app before you subscribe. <strong>If you do not cancel before the trial ends, it converts into a paid subscription and you are charged the price shown at that time.</strong></p>
+
+      <h3>Price, renewal and billing</h3>
+      <ul>
+        <li>The price and billing period are shown in the app <strong>before</strong> you confirm, and are charged through your Google Play account.</li>
+        <li><strong>The subscription renews automatically</strong> at the end of each period, unless you cancel at least 24 hours before the period ends.</li>
+        <li>The charge is made through Google Play within 24 hours before the end of the current period.</li>
+        <li>Prices may change. We will give notice in advance through Google Play and in the app, as required.</li>
+      </ul>
+
+      <h3>Cancelling</h3>
+      <p>You can cancel at any time: <strong>Google Play app → Menu → Subscriptions → Brushee → Cancel</strong></p>
+      <p>Cancelling stops future renewals. <strong>It does not refund the current period</strong> — you keep access until the period you already paid for ends.</p>
+
+      <h3>Refunds</h3>
+      <p>All payments are processed by Google Play, and <strong>refunds are governed by Google Play's refund policy</strong> — not by us. We cannot issue, approve or refuse refunds ourselves, and we never have access to your payment details. Refund requests go through Google Play.</p>
+
+      <h3>Restoring a subscription</h3>
+      <p>Subscriptions are tied to your Google Play account, not to a device. Installing Brushee on another device signed in with the same Google Play account restores the subscription automatically.</p>
+
+      <h3>Unlock codes</h3>
+      <p>We may issue an unlock code that grants free permanent access. Such codes are personal, are given at our discretion, may not be resold or publicly shared, and may be invalidated if we find they have been distributed publicly.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">4</span>Your licence to use the app</h2>
+      <p>We grant you a personal, non-exclusive, non-transferable, revocable licence to use Brushee on devices you own or control, for personal, non-commercial family use. You may not:</p>
+      <ul>
+        <li>copy, sell, rent, sublicense or redistribute the app;</li>
+        <li>reverse-engineer or attempt to extract the source code, except where the law says you may;</li>
+        <li>bypass, disable or attempt to circumvent the subscription system;</li>
+        <li>use the app in a way that breaks any applicable law.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">5</span>Requirements</h2>
+      <p>You need a compatible Android device with a working front camera and sufficient light for the camera to see the child's face. The camera guidance will not work well in poor lighting, at unusual angles, or if the face is partly hidden — this is a limitation of the technology, not a defect.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">6</span>Privacy</h2>
+      <p>Our <a href="./">Privacy Policy</a> explains what the app does with your family's information. <strong>The camera picture never leaves the device.</strong></p>
+    </section>
+
+    <section>
+      <h2><span class="n">7</span>Availability and changes to the app</h2>
+      <p>We may update, change or discontinue features. We do not promise that the app will always be available or error-free, nor that any particular feature will remain free or available.</p>
+      <p>If we make a material change to these terms, we will update the date above and publish the revised version at this URL. Continuing to use the app after that means you accept the change.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">8</span>Disclaimer of warranties</h2>
+      <p>Brushee is provided <strong>"as is" and "as available"</strong>, without warranties of any kind, whether express or implied, including fitness for a particular purpose and non-infringement, to the fullest extent permitted by law.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">9</span>Limitation of liability</h2>
+      <p>To the fullest extent permitted by law, we are not liable for indirect, incidental, special, consequential or punitive damages, or for any loss of data, arising out of or relating to your use of the app. Where liability cannot be excluded, our total liability is limited to the amount you paid for the app in the twelve months before the claim.</p>
+      <p>Nothing in these terms limits rights you have under mandatory consumer law in your country of residence.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">10</span>Termination</h2>
+      <p>You may stop using the app at any time by uninstalling it. We may suspend or end your access if you materially breach these terms — for example by attempting to circumvent the subscription system.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">11</span>Governing law</h2>
+      <p>These terms are governed by the laws of <strong>[JURISDICTION — TO BE COMPLETED]</strong>, and disputes are subject to the courts of that jurisdiction. This does not remove any protection you have under the mandatory consumer law of your own country of residence.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">12</span>Contact</h2>
+      <p>Questions about these terms: <a href="mailto:leonpq1987@gmail.com">leonpq1987@gmail.com</a></p>
+    </section>
+  </div>
+
+  <!-- ============================== 中文 ============================== -->
+  <div id="lang-zh" hidden>
+    <div class="hero">
+      <p>牙刷刷帮助孩子正确地刷牙。它不是医疗器械。</p>
+    </div>
+
+    <section>
+      <h2><span class="n">1</span>牙刷刷是什么</h2>
+      <p>牙刷刷是一款面向 6–12 岁儿童的刷牙指导应用。它使用前置摄像头跟随孩子的面部与牙刷，引导孩子完成一套牙医推荐的刷牙流程。</p>
+      <p>本条款是你与牙刷刷开发者（下称「我们」）之间就使用牙刷刷应用达成的协议。安装或使用本应用即表示你接受本条款；如不接受，请卸载。</p>
+      <p><strong>牙刷刷应由家长或监护人负责设置与管理。</strong>如果你尚未达到所在地订立合同所需的年龄，请让家长或监护人陪你一起阅读本条款。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">2</span>不是医疗器械</h2>
+      <p><strong>牙刷刷不是医疗器械。</strong>它只提供通用的刷牙方法引导，不诊断、不治疗、不预防任何疾病。</p>
+      <p>它<strong>不验证牙齿是否刷干净</strong>。它引导的是<em>方法</em>、可视化的是<em>牙区覆盖</em>，无法评估单个牙面的清洁程度。<strong>如有任何口腔健康问题，请务必咨询牙医。</strong>不要因为本应用显示的内容而拖延就医。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">3</span>订阅</h2>
+
+      <h3>订阅包含什么</h3>
+      <p>订阅会解锁摄像头实时引导功能。没有有效订阅时该功能不可用，但应用的其他部分（进度报告与设置）仍可正常使用。</p>
+
+      <h3>免费试用</h3>
+      <p>如提供免费试用，时长会在你订阅之前显示在应用内。<strong>若你在试用结束前没有取消，试用将转为付费订阅，并按当时显示的价格扣费。</strong></p>
+
+      <h3>价格、续费与扣款</h3>
+      <ul>
+        <li>价格与计费周期会在你确认<strong>之前</strong>显示在应用内，通过你的 Google Play 账号扣款。</li>
+        <li><strong>订阅会自动续费</strong>，除非你在当期结束前至少 24 小时取消。</li>
+        <li>扣款发生在当期结束前 24 小时内，由 Google Play 执行。</li>
+        <li>价格可能调整。我们会按 Google Play 的要求，通过 Google Play 与应用内提前通知。</li>
+      </ul>
+
+      <h3>取消</h3>
+      <p>你可以随时取消：<strong>Google Play 应用 → 菜单 → 订阅 → Brushee → 取消订阅</strong></p>
+      <p>取消只会停止后续续费，<strong>不会退还当前周期的费用</strong> —— 你仍可使用到已付费周期结束。</p>
+
+      <h3>退款</h3>
+      <p>所有付款均由 Google Play 处理，<strong>退款适用 Google Play 的退款政策</strong>，不由我们决定。我们无法自行发放、批准或拒绝退款，也从未接触过你的付款信息。退款申请请通过 Google Play 提出。</p>
+
+      <h3>恢复订阅</h3>
+      <p>订阅绑定在你的 Google Play 账号上，而不是某一台设备。在同一账号登录的另一台设备上安装牙刷刷，订阅会自动恢复。</p>
+
+      <h3>解锁码</h3>
+      <p>我们可能会发放用于免费永久使用的解锁码。此类码为个人所有、由我们酌情发放，不得转售或公开分享；一旦发现被公开传播，我们可能将其作废。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">4</span>使用许可</h2>
+      <p>我们授予你一项个人、非独占、不可转让、可撤销的许可，允许你在自己拥有或控制的设备上，为家庭个人非商业用途使用牙刷刷。你不得：</p>
+      <ul>
+        <li>复制、出售、出租、再许可或再分发本应用；</li>
+        <li>逆向工程或试图提取源代码（法律允许的情形除外）；</li>
+        <li>绕过、禁用或试图规避订阅系统；</li>
+        <li>以违反任何适用法律的方式使用本应用。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="n">5</span>运行条件</h2>
+      <p>你需要一台兼容的 Android 设备，具备可用的前置摄像头，且光线足以让摄像头看清孩子的面部。光线不足、角度异常或面部被遮挡时，摄像头引导的效果会变差 —— 这是技术的固有限制，不是缺陷。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">6</span>隐私</h2>
+      <p>我们的<a href="./">隐私政策</a>说明了本应用如何处理你家人的信息。<strong>相机画面绝不离开设备。</strong></p>
+    </section>
+
+    <section>
+      <h2><span class="n">7</span>可用性与功能变更</h2>
+      <p>我们可能会更新、调整或停止某些功能。我们不承诺应用始终可用或永不出错，也不承诺任何特定功能会一直免费或一直提供。</p>
+      <p>若本条款发生重大变更，我们会更新上方的日期，并在本页面发布修订后的版本。在此之后继续使用本应用，即表示你接受该变更。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">8</span>免责声明</h2>
+      <p>牙刷刷按<strong>「现状」与「现有」</strong>提供，在法律允许的最大范围内，不附带任何明示或默示的保证，包括对特定用途适用性与不侵权的保证。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">9</span>责任限制</h2>
+      <p>在法律允许的最大范围内，我们不对因使用本应用而产生的间接、附带、特殊、后果性或惩罚性损害，或任何数据丢失承担责任。对于依法不能免除的责任，我们的总责任以你在索赔发生前十二个月内为本应用支付的金额为限。</p>
+      <p>本条款不限制你依据所在国家/地区强制性消费者法律所享有的权利。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">10</span>终止</h2>
+      <p>你可以随时卸载本应用以停止使用。若你严重违反本条款 —— 例如试图规避订阅系统 —— 我们可能暂停或终止你的访问。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">11</span>适用法律</h2>
+      <p>本条款适用 <strong>[司法管辖区 —— 待补充]</strong> 的法律，争议由该司法管辖区的法院管辖。这不影响你依据所在国家/地区强制性消费者法律所享有的任何保护。</p>
+    </section>
+
+    <section>
+      <h2><span class="n">12</span>联系方式</h2>
+      <p>如对本条款有疑问，请联系：<a href="mailto:leonpq1987@gmail.com">leonpq1987@gmail.com</a></p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>Brushee · 牙刷刷 — <span id="ftr">A tooth-brushing coach for children aged 6–12.</span></p>
+  <p style="margin-top:8px"><a href="./" id="ftr-privacy">Privacy Policy</a></p>
+</footer>
+
+<script>
+  function setLang(lang){
+    var isEn = lang === 'en';
+    document.getElementById('lang-en').hidden = !isEn;
+    document.getElementById('lang-zh').hidden = isEn;
+    document.getElementById('btn-en').setAttribute('aria-pressed', isEn);
+    document.getElementById('btn-zh').setAttribute('aria-pressed', !isEn);
+    document.documentElement.lang = isEn ? 'en' : 'zh-CN';
+    document.getElementById('hdr-sub').textContent = isEn ? 'Terms of Service' : '服务条款';
+    document.getElementById('hdr-meta').textContent = isEn
+      ? 'Last updated: 26 September 2026'
+      : '最后更新：2026 年 9 月 26 日';
+    document.getElementById('hdr-dev').textContent = isEn
+      ? 'Published by SoLongAstoria · 由 SoLongAstoria 发布'
+      : '由 SoLongAstoria 发布';
+    document.getElementById('ftr').textContent = isEn
+      ? 'A tooth-brushing coach for children aged 6–12.'
+      : '面向 6–12 岁儿童的科学刷牙指导。';
+    document.getElementById('ftr-privacy').textContent = isEn ? 'Privacy Policy' : '隐私政策';
+    try { localStorage.setItem('brushee-lang', lang); } catch (e) {}
+  }
+  (function(){
+    var saved = null;
+    try { saved = localStorage.getItem('brushee-lang'); } catch (e) {}
+    var nav = (navigator.language || 'en').toLowerCase();
+    setLang(saved || (nav.indexOf('zh') === 0 ? 'zh' : 'en'));
+  })();
+</script>
+</body>
+</html>

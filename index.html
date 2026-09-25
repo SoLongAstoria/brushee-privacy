@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Brushee</title>
-<meta name="description" content="Privacy policy for Brushee (牙刷刷), a tooth-brushing coach for children aged 6–12. Everything stays on your phone.">
+<meta name="description" content="Privacy policy for Brushee (牙刷刷), a tooth-brushing coach for children aged 6–12. The camera picture never leaves the phone.">
 <link rel="icon" href="icon.png">
 <style>
   :root{
@@ -27,6 +27,7 @@
   header h1{margin:16px 0 6px;font-size:30px;letter-spacing:-.4px}
   header .sub{font-size:15px;opacity:.82;margin:0}
   header .meta{font-size:13px;opacity:.72;margin-top:10px}
+  header .dev{font-size:13px;opacity:.72;margin-top:4px}
   .lang{position:absolute;top:16px;right:18px;display:flex;gap:6px}
   .lang button{
     border:1px solid rgba(11,46,42,.25); background:rgba(255,255,255,.55);
@@ -48,6 +49,7 @@
     color:var(--mint); font-size:13px; font-weight:800;
     display:flex;align-items:center;justify-content:center;
   }
+  h3{font-size:14.5px;color:var(--ink);margin:16px 0 8px}
   p{margin:0 0 11px}
   p:last-child{margin-bottom:0}
   ul{margin:0 0 11px;padding-left:20px}
@@ -70,6 +72,7 @@
   }
   .note strong{color:#B4442A}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:0 18px 44px}
+  footer a{color:var(--muted)}
   [hidden]{display:none!important}
   @media (max-width:520px){
     header{padding:36px 16px 30px}
@@ -89,83 +92,104 @@
   <img src="icon.png" alt="Brushee">
   <h1>Brushee · 牙刷刷</h1>
   <p class="sub" id="hdr-sub">Privacy Policy</p>
-  <p class="meta" id="hdr-meta">Last updated: 25 September 2026</p>
+  <p class="dev" id="hdr-dev">Published by SoLongAstoria · 由 SoLongAstoria 发布</p>
+  <p class="meta" id="hdr-meta">Last updated: 26 September 2026</p>
 </header>
 
 <main>
   <!-- ============================== ENGLISH ============================== -->
   <div id="lang-en">
     <div class="hero">
-      <p>The short version: everything stays on your phone.</p>
+      <p>The short version: the camera picture never leaves your phone.</p>
     </div>
 
     <section>
-      <h2><span class="n">1</span>Information we do NOT collect</h2>
-      <p>Brushee has <strong>no servers and no network access</strong>. We do not collect, transmit, sell or share any personal information. Specifically, we do not collect:</p>
+      <h2><span class="n">1</span>Camera</h2>
+      <p>Brushee asks for the <strong>front camera</strong>, and uses it only while a brushing session is running.</p>
       <ul>
-        <li>Names, email addresses, phone numbers or account credentials — Brushee has no accounts and no sign-in.</li>
-        <li>Camera images or video, face landmarks, or any derived facial data.</li>
+        <li><strong>What it sees:</strong> the camera picture and the child's brushing motion.</li>
+        <li><strong>Why:</strong> to find the face and the toothbrush, so the app can say which area to brush next and for how long.</li>
+        <li><strong>Where it is processed:</strong> entirely <strong>on your device</strong>, by an on-device machine-learning model (MediaPipe). Frames are analysed in memory and then discarded.</li>
+        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Frames are never recorded, never saved, never uploaded. <strong>The app does not have the internet permission</strong>, so it is technically incapable of sending them anywhere.</li>
+      </ul>
+      <p>You can decline the camera at first launch and revoke it at any time in Android Settings. Without it, the live guidance is unavailable but the app still works.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">2</span>What we do NOT collect</h2>
+      <ul>
+        <li>Camera images, video, face landmarks, or any derived facial data.</li>
         <li>Location data.</li>
         <li>Advertising identifiers (no advertising ID is requested or used).</li>
         <li>Analytics, crash reports, or usage telemetry.</li>
+        <li>Your name, email address, phone number or account credentials — <strong>Brushee has no accounts and no sign-in.</strong></li>
+        <li>Any device identifier (we do not read ANDROID_ID, IMEI, MAC address or similar).</li>
       </ul>
+      <p>We have no servers. Nothing about your child is transmitted to us or to anyone else.</p>
     </section>
 
     <section>
-      <h2><span class="n">2</span>Camera</h2>
-      <p>Brushee requests access to the <strong>front camera</strong>, and only while a brushing session is running.</p>
-      <ul>
-        <li><strong>What it looks at:</strong> the camera picture and the child's brushing motion.</li>
-        <li><strong>Why:</strong> to locate the face and the toothbrush so the app can tell the child which area to brush next and how long to keep going.</li>
-        <li><strong>Where it is processed:</strong> entirely <strong>on your device</strong>, using an on-device machine-learning model (MediaPipe). Frames are analysed in memory and then discarded.</li>
-        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Camera frames are never recorded, never stored, and never uploaded. The app is not able to access the network.</li>
-      </ul>
-      <p>You can decline the camera at first launch, and you can revoke camera access at any time in Android Settings. Without the camera the guidance features are unavailable, but the app remains usable.</p>
-    </section>
-
-    <section>
-      <h2><span class="n">3</span>Information stored on your device</h2>
-      <p>Brushee saves a small amount of data <strong>locally on your phone only</strong>, so that progress is not lost between sessions:</p>
+      <h2><span class="n">3</span>What is stored on your device</h2>
+      <p>Brushee saves a small amount of data <strong>locally on your phone only</strong>:</p>
       <table>
         <tr><th>What</th><th>Why</th></tr>
         <tr><td>Child's nickname</td><td>To greet the child and label their progress</td></tr>
-        <tr><td>Child's age</td><td>To tailor the parent-facing tip shown after brushing</td></tr>
+        <tr><td>Child's age</td><td>To pick the right parent-facing tip after brushing</td></tr>
         <tr><td>Toothbrush type (manual / electric)</td><td>To tune the motion-tracking sensitivity</td></tr>
         <tr><td>Brushing history (date, duration, star count, per-area coverage)</td><td>To build the progress report and streaks</td></tr>
         <tr><td>Reminder times, voice and language preferences</td><td>To make the app behave the way you set it</td></tr>
+        <tr><td>Whether an unlock code has been redeemed</td><td>So you don't have to enter it again</td></tr>
       </table>
-      <p>This data is kept in the app's private storage area. It is not readable by other apps and is <strong>not</strong> backed up to any cloud service.</p>
-      <p><strong>Deleting it:</strong> open <strong>Settings → Manage → Delete</strong> to remove a child's profile and history, or uninstall the app to erase everything at once.</p>
+      <p>This is kept in the app's private storage. Other apps cannot read it.</p>
+
+      <h3>System backup</h3>
+      <p>Android can include app data in your phone's own backup (to your Google Drive), or in a device-to-device transfer when you change phones. <strong>This is a feature of your operating system, not something Brushee does</strong> — the data goes to <em>your</em> Google account, under <em>your</em> control, and we never see it. You can turn it off in Android Settings → System → Backup.</p>
+      <p>Only the data listed in the table above is included. Camera data never is, because none is ever stored in the first place.</p>
+      <p><strong>Deleting it:</strong> open <strong>Settings → Child → Delete</strong> to remove a child's profile and history, or uninstall the app to erase everything at once. To also clear what went into a system backup, remove Brushee from your Google Drive backup in Android Settings.</p>
     </section>
 
     <section>
-      <h2><span class="n">4</span>Notifications</h2>
-      <p>If you set brushing reminders, Brushee schedules a local notification at those times. Reminders are generated on the device; no reminder data is sent anywhere.</p>
+      <h2><span class="n">4</span>Subscriptions and payments</h2>
+      <p>Brushee offers an optional subscription. <strong>All payment is handled by Google Play.</strong></p>
+      <ul>
+        <li>We never see or receive your name, email address, card details, or any other payment information.</li>
+        <li>The app asks Google Play whether a valid subscription exists. It receives only a yes/no answer — it cannot identify <em>who</em> you are.</li>
+        <li>Google's handling of your payment data is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+        <li>You can view, manage or cancel your subscription at any time in Google Play → Subscriptions.</li>
+      </ul>
+      <p>The app holds the <code>com.android.vending.BILLING</code> permission, which is what allows it to ask Google Play about your subscription. <strong>This does not grant the app internet access.</strong></p>
     </section>
 
     <section>
-      <h2><span class="n">5</span>Children's privacy</h2>
-      <p>Brushee is designed for children aged 6–12 and is intended to be set up by a parent or guardian.</p>
-      <p>Because the app collects <strong>no personal information</strong> and transmits <strong>nothing off the device</strong>, there is no personal data for us (or anyone else) to hold about a child. The nickname, age and brushing history described in section 3 stay on your phone and are never sent to us. We do not show advertising, we do not build profiles, and we do not share data with third parties.</p>
+      <h2><span class="n">5</span>Notifications</h2>
+      <p>If you set brushing reminders, Brushee schedules a local notification at those times. Reminders are generated on the device; nothing is sent anywhere.</p>
     </section>
 
     <section>
-      <h2><span class="n">6</span>Third-party components</h2>
-      <p>Brushee uses two open-source libraries from Google, both running entirely on-device:</p>
+      <h2><span class="n">6</span>Children's privacy</h2>
+      <p>Brushee is designed for children aged 6–12 and is meant to be set up by a parent or guardian.</p>
+      <p>Because the app collects <strong>no personal information</strong> and transmits <strong>nothing off the device</strong>, there is no personal data for us — or anyone else — to hold about a child. The nickname, age and brushing history stay on your phone. We do not show advertising, we do not build profiles, and we do not share data with third parties.</p>
+      <p>Subscription settings and any unlock code are entered by an adult, behind a parental gate.</p>
+    </section>
+
+    <section>
+      <h2><span class="n">7</span>Third-party components</h2>
+      <p>Brushee uses these libraries, <strong>all running entirely on-device</strong>:</p>
       <ul>
         <li><strong>CameraX</strong> — camera capture.</li>
-        <li><strong>MediaPipe Tasks Vision</strong> — on-device face and hand landmark detection.</li>
+        <li><strong>MediaPipe Tasks Vision</strong> (Google) — on-device face and hand landmark detection.</li>
+        <li><strong>Google Play Billing</strong> (Google) — asking Google Play whether a subscription is active.</li>
       </ul>
-      <p>Neither library is configured to send data anywhere, and the app declares no network permission.</p>
+      <p>None of them sends data anywhere on our behalf, and the app declares no internet permission.</p>
     </section>
 
     <section>
-      <h2><span class="n">7</span>Changes to this policy</h2>
+      <h2><span class="n">8</span>Changes to this policy</h2>
       <p>If this policy changes, we will update the "Last updated" date above and publish the revised version at this URL.</p>
     </section>
 
     <section>
-      <h2><span class="n">8</span>Contact</h2>
+      <h2><span class="n">9</span>Contact</h2>
       <p>Questions about this policy: <a href="mailto:leonpq1987@gmail.com">leonpq1987@gmail.com</a></p>
     </section>
 
@@ -177,36 +201,37 @@
   <!-- ============================== 中文 ============================== -->
   <div id="lang-zh" hidden>
     <div class="hero">
-      <p>一句话：所有数据都只留在这台手机上。</p>
+      <p>一句话概括：相机画面绝不离开你的手机。</p>
     </div>
 
     <section>
-      <h2><span class="n">1</span>我们不收集任何信息</h2>
-      <p>牙刷刷<strong>没有服务器，也没有网络访问能力</strong>。我们不收集、不传输、不出售、不共享任何个人信息。具体来说，我们不收集：</p>
+      <h2><span class="n">1</span>摄像头</h2>
+      <p>牙刷刷会申请使用<strong>前置摄像头</strong>，且仅在刷牙过程中使用。</p>
       <ul>
-        <li>姓名、邮箱、电话号码或账号凭据 —— 本应用没有账号，也不需要登录。</li>
-        <li>摄像头画面或视频、面部特征点，以及任何由此衍生的面部数据。</li>
-        <li>位置信息。</li>
-        <li>广告标识符（不申请也不使用任何广告 ID）。</li>
-        <li>统计分析、崩溃报告或使用行为数据。</li>
+        <li><strong>看到什么：</strong>摄像头画面与孩子的刷牙动作。</li>
+        <li><strong>用来做什么：</strong>定位面部与牙刷，从而告诉孩子下一步该刷哪里、还要刷多久。</li>
+        <li><strong>在哪里处理：</strong>完全在<strong>你的设备上</strong>，由端侧机器学习模型（MediaPipe）处理。画面仅在内存中分析，随后即被丢弃。</li>
+        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。<strong>本应用不具备联网权限</strong>，技术上就不可能把它们发出去。</li>
       </ul>
+      <p>你可以在首次启动时拒绝授权，也可以随时在 Android 系统设置中撤销。没有摄像头权限时，实时引导不可用，但应用仍可正常使用。</p>
     </section>
 
     <section>
-      <h2><span class="n">2</span>摄像头</h2>
-      <p>牙刷刷会申请使用<strong>前置摄像头</strong>，且仅在刷牙过程中使用。</p>
+      <h2><span class="n">2</span>我们不收集什么</h2>
       <ul>
-        <li><strong>看到什么：</strong>摄像头画面和孩子刷牙的动作。</li>
-        <li><strong>用来做什么：</strong>定位面部与牙刷的位置，从而告诉孩子下一步该刷哪里、还要刷多久。</li>
-        <li><strong>在哪里处理：</strong>完全在<strong>你的设备上</strong>，使用端侧机器学习模型（MediaPipe）。画面仅在内存中分析，随后即被丢弃。</li>
-        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。本应用不具备联网能力。</li>
+        <li>摄像头画面、视频、面部特征点，以及任何由此衍生的面部数据。</li>
+        <li>位置信息。</li>
+        <li>广告标识符（不申请也不使用任何广告 ID）。</li>
+        <li>统计分析、崩溃报告或使用行为数据。</li>
+        <li>你的姓名、邮箱、电话或账号凭据 —— <strong>本应用没有账号，也不需要登录。</strong></li>
+        <li>任何设备标识（不读取 ANDROID_ID、IMEI、MAC 地址等）。</li>
       </ul>
-      <p>你可以在首次启动时拒绝授权，也可以随时在 Android 系统设置中撤销摄像头权限。没有摄像头权限时，实时引导功能不可用，但应用仍可正常打开使用。</p>
+      <p>我们没有服务器。关于你孩子的任何信息都不会被传给我们或任何其他人。</p>
     </section>
 
     <section>
       <h2><span class="n">3</span>保存在你设备上的信息</h2>
-      <p>为了不丢失刷牙进度，牙刷刷会在<strong>你的手机本地</strong>保存少量数据：</p>
+      <p>牙刷刷只会在<strong>你的手机本地</strong>保存少量数据：</p>
       <table>
         <tr><th>内容</th><th>用途</th></tr>
         <tr><td>孩子的昵称</td><td>问候孩子、标记进度归属</td></tr>
@@ -214,39 +239,58 @@
         <tr><td>牙刷类型（手动 / 电动）</td><td>调整动作识别的灵敏度</td></tr>
         <tr><td>刷牙记录（日期、时长、星数、各牙区覆盖）</td><td>生成进度报告与连刷统计</td></tr>
         <tr><td>提醒时间、语音与语言偏好</td><td>让应用按你的设置运行</td></tr>
+        <tr><td>是否已兑换过解锁码</td><td>免得你每次都要重新输入</td></tr>
       </table>
-      <p>这些数据存放在应用的私有目录中，其他应用无法读取，也<strong>不会</strong>备份到任何云服务。</p>
-      <p><strong>如何删除：</strong>在「设置 → 管理 → 删除」中移除某个宝宝的档案与记录；卸载应用则会一次性清除全部数据。</p>
+      <p>这些数据存放在应用的私有目录中，其他应用无法读取。</p>
+
+      <h3>关于系统备份</h3>
+      <p>Android 可能会把应用数据纳入<strong>手机自己的备份</strong>（存到你的 Google Drive），或在你换手机时随<strong>设备间直传</strong>一起搬过去。<strong>这是操作系统的功能，不是牙刷刷在上传</strong> —— 数据进的是<strong>你自己的</strong> Google 账号，由<strong>你自己</strong>掌控，我们永远看不到。你可以在 Android 设置 → 系统 → 备份中关闭它。</p>
+      <p>进备份的只有上面表格里列出的数据。相机画面永远不在其中，因为压根就没有被保存过。</p>
+      <p><strong>如何删除：</strong>在「设置 → 宝宝 → 删除」中移除某个宝宝的档案与记录；卸载应用则会一次性清除全部数据。若还想清掉已进入系统备份的部分，请在 Android 设置的备份中把牙刷刷移除。</p>
     </section>
 
     <section>
-      <h2><span class="n">4</span>通知</h2>
+      <h2><span class="n">4</span>订阅与付款</h2>
+      <p>牙刷刷提供可选的订阅。<strong>所有付款都由 Google Play 处理。</strong></p>
+      <ul>
+        <li>我们不会看到或收到你的姓名、邮箱、银行卡信息或任何其他付款信息。</li>
+        <li>应用只是向 Google Play 询问是否存在有效订阅，得到的仅仅是「是 / 否」，<strong>无法识别你是谁</strong>。</li>
+        <li>Google 对付款数据的处理适用 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</li>
+        <li>你可以随时在 Google Play → 订阅 中查看、管理或取消订阅。</li>
+      </ul>
+      <p>应用持有 <code>com.android.vending.BILLING</code> 权限，它允许应用向 Google Play 查询订阅状态。<strong>这条权限不会给应用任何联网能力。</strong></p>
+    </section>
+
+    <section>
+      <h2><span class="n">5</span>通知</h2>
       <p>如果你设置了刷牙提醒，牙刷刷会在相应时间发出本地通知。提醒完全在设备上生成，不涉及任何数据传输。</p>
     </section>
 
     <section>
-      <h2><span class="n">5</span>儿童隐私</h2>
+      <h2><span class="n">6</span>儿童隐私</h2>
       <p>牙刷刷面向 6–12 岁儿童设计，应由家长或监护人完成设置。</p>
-      <p>由于本应用<strong>不收集任何个人信息</strong>、也<strong>不向设备外传输任何数据</strong>，因此我们（或任何第三方）都不持有关于孩子的个人数据。第 3 节所述的昵称、年龄与刷牙记录都留在你的手机上，从不会发送给我们。我们不展示广告、不做用户画像、不与第三方共享数据。</p>
+      <p>由于本应用<strong>不收集任何个人信息</strong>、也<strong>不向设备外传输任何数据</strong>，我们（或任何第三方）都不持有关于孩子的个人数据。昵称、年龄与刷牙记录都留在你的手机上。我们不展示广告、不做用户画像、不与第三方共享数据。</p>
+      <p>订阅设置与解锁码的输入都由大人在「家长门」之后完成。</p>
     </section>
 
     <section>
-      <h2><span class="n">6</span>第三方组件</h2>
-      <p>牙刷刷使用两个来自 Google 的开源库，二者均完全在设备本地运行：</p>
+      <h2><span class="n">7</span>第三方组件</h2>
+      <p>牙刷刷使用以下库，<strong>全部完全在设备本地运行</strong>：</p>
       <ul>
         <li><strong>CameraX</strong> —— 摄像头采集。</li>
-        <li><strong>MediaPipe Tasks Vision</strong> —— 端侧人脸与手部特征点检测。</li>
+        <li><strong>MediaPipe Tasks Vision</strong>（Google）—— 端侧人脸与手部特征点检测。</li>
+        <li><strong>Google Play Billing</strong>（Google）—— 向 Google Play 查询订阅是否有效。</li>
       </ul>
-      <p>这两个库都没有被配置为向任何地方发送数据，应用本身也未声明任何网络权限。</p>
+      <p>它们都不会代我们向任何地方发送数据，应用本身也未声明联网权限。</p>
     </section>
 
     <section>
-      <h2><span class="n">7</span>政策变更</h2>
+      <h2><span class="n">8</span>政策变更</h2>
       <p>若本政策发生变更，我们会更新上方的「最后更新」日期，并在本页面发布修订后的版本。</p>
     </section>
 
     <section>
-      <h2><span class="n">8</span>联系方式</h2>
+      <h2><span class="n">9</span>联系方式</h2>
       <p>如对本政策有疑问，请联系：<a href="mailto:leonpq1987@gmail.com">leonpq1987@gmail.com</a></p>
     </section>
 
@@ -258,6 +302,7 @@
 
 <footer>
   <p>Brushee · 牙刷刷 — <span id="ftr">A tooth-brushing coach for children aged 6–12.</span></p>
+  <p style="margin-top:8px"><a href="terms.html" id="ftr-terms">Terms of Service</a></p>
 </footer>
 
 <script>
@@ -270,11 +315,15 @@
     document.documentElement.lang = isEn ? 'en' : 'zh-CN';
     document.getElementById('hdr-sub').textContent = isEn ? 'Privacy Policy' : '隐私政策';
     document.getElementById('hdr-meta').textContent = isEn
-      ? 'Last updated: 25 September 2026'
-      : '最后更新：2026 年 9 月 25 日';
+      ? 'Last updated: 26 September 2026'
+      : '最后更新：2026 年 9 月 26 日';
+    document.getElementById('hdr-dev').textContent = isEn
+      ? 'Published by SoLongAstoria · 由 SoLongAstoria 发布'
+      : '由 SoLongAstoria 发布';
     document.getElementById('ftr').textContent = isEn
       ? 'A tooth-brushing coach for children aged 6–12.'
       : '面向 6–12 岁儿童的科学刷牙指导。';
+    document.getElementById('ftr-terms').textContent = isEn ? 'Terms of Service' : '服务条款';
     try { localStorage.setItem('brushee-lang', lang); } catch (e) {}
   }
   // 默认英文；用户手动切过就沿用其选择
