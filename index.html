@@ -71,6 +71,11 @@
     border:1px solid #FFD9CC; border-radius:14px; padding:16px 18px; margin-bottom:14px;
   }
   .note strong{color:#B4442A}
+  .child{
+    background:#EEF7F1; border:1px solid #BFE5D8; border-radius:14px;
+    padding:16px 18px; margin-bottom:14px; font-size:14.5px;
+  }
+  .child strong{color:var(--ink)}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:0 18px 44px}
   footer a{color:var(--muted)}
   [hidden]{display:none!important}
@@ -93,7 +98,7 @@
   <h1>Brushee · 牙刷刷</h1>
   <p class="sub" id="hdr-sub">Privacy Policy</p>
   <p class="dev" id="hdr-dev">Published by SoLongAstoria · 由 SoLongAstoria 发布</p>
-  <p class="meta" id="hdr-meta">Last updated: 26 September 2026</p>
+  <p class="meta" id="hdr-meta">Last updated: 4 December 2026</p>
 </header>
 
 <main>
@@ -103,16 +108,21 @@
       <p>The short version: the camera picture never leaves your phone.</p>
     </div>
 
+    <div class="child">
+      <strong>Children's privacy:</strong> Brushee is made for children. Read our dedicated
+      <a href="children.html">Children's Privacy Policy</a>.
+    </div>
+
     <section>
       <h2><span class="n">1</span>Camera</h2>
       <p>Brushee asks for the <strong>front camera</strong>, and uses it only while a brushing session is running.</p>
       <ul>
         <li><strong>What it sees:</strong> the camera picture and the child's brushing motion.</li>
         <li><strong>Why:</strong> to find the face and the toothbrush, so the app can say which area to brush next and for how long.</li>
-        <li><strong>Where it is processed:</strong> entirely <strong>on your device</strong>, by an on-device machine-learning model (MediaPipe). Frames are analysed in memory and then discarded.</li>
-        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Frames are never recorded, never saved, never uploaded. <strong>The app does not have the internet permission</strong>, so it is technically incapable of sending them anywhere.</li>
+        <li><strong>Where it is processed:</strong> entirely <strong>on your device</strong>, by an on-device machine-learning model. Frames are analysed in memory and then discarded.</li>
+        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Frames are never recorded, never saved, never uploaded. The only network request the app makes is the HTTPS subscription check with the app store (Huawei AppGallery on HarmonyOS, Google Play on Android); it never includes camera frames or children's data.</li>
       </ul>
-      <p>You can decline the camera at first launch and revoke it at any time in Android Settings. Without it, the live guidance is unavailable but the app still works.</p>
+      <p>You can decline the camera at first launch and revoke it at any time in system settings. Without it, the live guidance is unavailable but the app still works.</p>
     </section>
 
     <section>
@@ -143,21 +153,21 @@
       <p>This is kept in the app's private storage. Other apps cannot read it.</p>
 
       <h3>System backup</h3>
-      <p>Android can include app data in your phone's own backup (to your Google Drive), or in a device-to-device transfer when you change phones. <strong>This is a feature of your operating system, not something Brushee does</strong> — the data goes to <em>your</em> Google account, under <em>your</em> control, and we never see it. You can turn it off in Android Settings → System → Backup.</p>
+      <p>The operating system may include app data in your phone's own backup (for example Huawei Cloud on HarmonyOS or Google Drive on Android), or in a device-to-device transfer when you change phones. <strong>This is a feature of your operating system, not something Brushee does</strong> — the data goes to <em>your</em> account, under <em>your</em> control, and we never see it. You can turn it off in the system settings.</p>
       <p>Only the data listed in the table above is included. Camera data never is, because none is ever stored in the first place.</p>
-      <p><strong>Deleting it:</strong> open <strong>Settings → Child → Delete</strong> to remove a child's profile and history, or uninstall the app to erase everything at once. To also clear what went into a system backup, remove Brushee from your Google Drive backup in Android Settings.</p>
+      <p><strong>Deleting it:</strong> in the Parent area (protected by a PIN) use "Delete all data" or delete a child's profile, or uninstall the app to erase everything at once. To also clear what went into a system backup, remove Brushee from your system backup settings.</p>
     </section>
 
     <section>
       <h2><span class="n">4</span>Subscriptions and payments</h2>
-      <p>Brushee offers an optional subscription. <strong>All payment is handled by Google Play.</strong></p>
+      <p>Brushee offers an optional subscription. <strong>All payment is handled by the app store</strong> — Huawei AppGallery on HarmonyOS, Google Play on Android.</p>
       <ul>
         <li>We never see or receive your name, email address, card details, or any other payment information.</li>
-        <li>The app asks Google Play whether a valid subscription exists. It receives only a yes/no answer — it cannot identify <em>who</em> you are.</li>
-        <li>Google's handling of your payment data is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+        <li>The app asks the app store whether a valid subscription exists. It receives only a yes/no answer — it cannot identify <em>who</em> you are.</li>
+        <li>The store's handling of your payment data is governed by <a href="https://consumer.huawei.com/cn/privacy/">Huawei's privacy statement</a> (HarmonyOS) or <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> (Android).</li>
         <li>You can view, manage or cancel your subscription at any time in Google Play → Subscriptions.</li>
       </ul>
-      <p>The app holds the <code>com.android.vending.BILLING</code> permission, which is what allows it to ask Google Play about your subscription. <strong>This does not grant the app internet access.</strong></p>
+      <p>On HarmonyOS the app asks Huawei AppGallery about your subscription over HTTPS; on Android it asks Google Play. Neither request includes camera frames or children's information.</p>
     </section>
 
     <section>
@@ -170,17 +180,18 @@
       <p>Brushee is designed for children aged 6–12 and is meant to be set up by a parent or guardian.</p>
       <p>Because the app collects <strong>no personal information</strong> and transmits <strong>nothing off the device</strong>, there is no personal data for us — or anyone else — to hold about a child. The nickname, age and brushing history stay on your phone. We do not show advertising, we do not build profiles, and we do not share data with third parties.</p>
       <p>Subscription settings and any unlock code are entered by an adult, behind a parental gate.</p>
+      <p><a href="children.html"><strong>Read the full Children's Privacy Policy →</strong></a></p>
     </section>
 
     <section>
       <h2><span class="n">7</span>Third-party components</h2>
       <p>Brushee uses these libraries, <strong>all running entirely on-device</strong>:</p>
       <ul>
-        <li><strong>CameraX</strong> — camera capture.</li>
-        <li><strong>MediaPipe Tasks Vision</strong> (Google) — on-device face and hand landmark detection.</li>
-        <li><strong>Google Play Billing</strong> (Google) — asking Google Play whether a subscription is active.</li>
+        <li><strong>System camera framework</strong> (HarmonyOS CameraKit / Android CameraX) — camera capture.</li>
+        <li><strong>On-device vision and ML frameworks</strong> (HarmonyOS Core Vision Kit and MindSpore Lite / MediaPipe Tasks Vision on Android) — face and toothbrush detection.</li>
+        <li><strong>App-store billing</strong> (HarmonyOS IAP Kit / Google Play Billing) — checking whether a subscription is active.</li>
       </ul>
-      <p>None of them sends data anywhere on our behalf, and the app declares no internet permission.</p>
+      <p>None of them sends data anywhere on our behalf. The only network request is the subscription check described above.</p>
     </section>
 
     <section>
@@ -204,16 +215,21 @@
       <p>一句话概括：相机画面绝不离开你的手机。</p>
     </div>
 
+    <div class="child">
+      <strong>儿童隐私：</strong>牙刷刷面向儿童，请阅读专门的
+      <a href="children.html">《儿童隐私政策》</a>。
+    </div>
+
     <section>
       <h2><span class="n">1</span>摄像头</h2>
       <p>牙刷刷会申请使用<strong>前置摄像头</strong>，且仅在刷牙过程中使用。</p>
       <ul>
         <li><strong>看到什么：</strong>摄像头画面与孩子的刷牙动作。</li>
         <li><strong>用来做什么：</strong>定位面部与牙刷，从而告诉孩子下一步该刷哪里、还要刷多久。</li>
-        <li><strong>在哪里处理：</strong>完全在<strong>你的设备上</strong>，由端侧机器学习模型（MediaPipe）处理。画面仅在内存中分析，随后即被丢弃。</li>
-        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。<strong>本应用不具备联网权限</strong>，技术上就不可能把它们发出去。</li>
+        <li><strong>在哪里处理：</strong>完全在<strong>你的设备上</strong>，由端侧机器学习模型处理。画面仅在内存中分析，随后即被丢弃。</li>
+        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。应用唯一的联网请求是向应用商店校验订阅状态（HarmonyOS 为华为应用市场，Android 为 Google Play，HTTPS），该请求不包含相机画面或儿童信息。</li>
       </ul>
-      <p>你可以在首次启动时拒绝授权，也可以随时在 Android 系统设置中撤销。没有摄像头权限时，实时引导不可用，但应用仍可正常使用。</p>
+      <p>你可以在首次启动时拒绝授权，也可以随时在系统设置中撤销。没有摄像头权限时，实时引导不可用，但应用仍可正常使用。</p>
     </section>
 
     <section>
@@ -244,21 +260,21 @@
       <p>这些数据存放在应用的私有目录中，其他应用无法读取。</p>
 
       <h3>关于系统备份</h3>
-      <p>Android 可能会把应用数据纳入<strong>手机自己的备份</strong>（存到你的 Google Drive），或在你换手机时随<strong>设备间直传</strong>一起搬过去。<strong>这是操作系统的功能，不是牙刷刷在上传</strong> —— 数据进的是<strong>你自己的</strong> Google 账号，由<strong>你自己</strong>掌控，我们永远看不到。你可以在 Android 设置 → 系统 → 备份中关闭它。</p>
+      <p>操作系统可能会把应用数据纳入<strong>手机自己的备份</strong>（例如 HarmonyOS 上的华为云空间、Android 上的 Google Drive），或在你换手机时随<strong>设备间直传</strong>一起搬过去。<strong>这是操作系统的功能，不是牙刷刷在上传</strong> —— 数据进的是<strong>你自己的</strong>账号，由<strong>你自己</strong>掌控，我们永远看不到。你可以在系统设置中关闭它。</p>
       <p>进备份的只有上面表格里列出的数据。相机画面永远不在其中，因为压根就没有被保存过。</p>
-      <p><strong>如何删除：</strong>在「设置 → 宝宝 → 删除」中移除某个宝宝的档案与记录；卸载应用则会一次性清除全部数据。若还想清掉已进入系统备份的部分，请在 Android 设置的备份中把牙刷刷移除。</p>
+      <p><strong>如何删除：</strong>在家长页（有 PIN 保护）使用「清除所有数据」，或删除某个宝宝的档案；卸载应用则会一次性清除全部数据。若还想清掉已进入系统备份的部分，请在系统备份设置中把牙刷刷移除。</p>
     </section>
 
     <section>
       <h2><span class="n">4</span>订阅与付款</h2>
-      <p>牙刷刷提供可选的订阅。<strong>所有付款都由 Google Play 处理。</strong></p>
+      <p>牙刷刷提供可选的订阅。<strong>所有付款都由应用商店处理</strong> —— HarmonyOS 上为华为应用市场，Android 上为 Google Play。</p>
       <ul>
         <li>我们不会看到或收到你的姓名、邮箱、银行卡信息或任何其他付款信息。</li>
-        <li>应用只是向 Google Play 询问是否存在有效订阅，得到的仅仅是「是 / 否」，<strong>无法识别你是谁</strong>。</li>
-        <li>Google 对付款数据的处理适用 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</li>
+        <li>应用只是向应用商店询问是否存在有效订阅，得到的仅仅是「是 / 否」，<strong>无法识别你是谁</strong>。</li>
+        <li>应用商店对付款数据的处理适用 <a href="https://consumer.huawei.com/cn/privacy/">华为隐私声明</a>（HarmonyOS）或 <a href="https://policies.google.com/privacy">Google 隐私政策</a>（Android）。</li>
         <li>你可以随时在 Google Play → 订阅 中查看、管理或取消订阅。</li>
       </ul>
-      <p>应用持有 <code>com.android.vending.BILLING</code> 权限，它允许应用向 Google Play 查询订阅状态。<strong>这条权限不会给应用任何联网能力。</strong></p>
+      <p>HarmonyOS 上应用通过 HTTPS 向华为应用市场查询订阅状态，Android 上向 Google Play 查询。两者都不包含相机画面或儿童信息。</p>
     </section>
 
     <section>
@@ -271,17 +287,18 @@
       <p>牙刷刷面向 6–12 岁儿童设计，应由家长或监护人完成设置。</p>
       <p>由于本应用<strong>不收集任何个人信息</strong>、也<strong>不向设备外传输任何数据</strong>，我们（或任何第三方）都不持有关于孩子的个人数据。昵称、年龄与刷牙记录都留在你的手机上。我们不展示广告、不做用户画像、不与第三方共享数据。</p>
       <p>订阅设置与解锁码的输入都由大人在「家长门」之后完成。</p>
+      <p><a href="children.html"><strong>阅读完整的《儿童隐私政策》→</strong></a></p>
     </section>
 
     <section>
       <h2><span class="n">7</span>第三方组件</h2>
       <p>牙刷刷使用以下库，<strong>全部完全在设备本地运行</strong>：</p>
       <ul>
-        <li><strong>CameraX</strong> —— 摄像头采集。</li>
-        <li><strong>MediaPipe Tasks Vision</strong>（Google）—— 端侧人脸与手部特征点检测。</li>
-        <li><strong>Google Play Billing</strong>（Google）—— 向 Google Play 查询订阅是否有效。</li>
+        <li><strong>系统相机框架</strong>（HarmonyOS CameraKit / Android CameraX）—— 摄像头采集。</li>
+        <li><strong>端侧视觉与机器学习框架</strong>（HarmonyOS Core Vision Kit、MindSpore Lite / Android MediaPipe Tasks Vision）—— 人脸与牙刷检测。</li>
+        <li><strong>应用商店内购</strong>（HarmonyOS IAP Kit / Google Play Billing）—— 查询订阅是否有效。</li>
       </ul>
-      <p>它们都不会代我们向任何地方发送数据，应用本身也未声明联网权限。</p>
+      <p>它们都不会代我们向任何地方发送数据；应用唯一的外发请求就是上面提到的订阅校验。</p>
     </section>
 
     <section>
@@ -302,7 +319,10 @@
 
 <footer>
   <p>Brushee · 牙刷刷 — <span id="ftr">A tooth-brushing coach for children aged 6–12.</span></p>
-  <p style="margin-top:8px"><a href="terms.html" id="ftr-terms">Terms of Service</a></p>
+  <p style="margin-top:8px">
+    <a href="children.html" id="ftr-child">Children's Privacy Policy</a> ·
+    <a href="terms.html" id="ftr-terms">Terms of Service</a>
+  </p>
 </footer>
 
 <script>
@@ -315,14 +335,16 @@
     document.documentElement.lang = isEn ? 'en' : 'zh-CN';
     document.getElementById('hdr-sub').textContent = isEn ? 'Privacy Policy' : '隐私政策';
     document.getElementById('hdr-meta').textContent = isEn
-      ? 'Last updated: 26 September 2026'
-      : '最后更新：2026 年 9 月 26 日';
+      ? 'Last updated: 4 December 2026'
+      : '最后更新：2026 年 12 月 4 日';
     document.getElementById('hdr-dev').textContent = isEn
       ? 'Published by SoLongAstoria · 由 SoLongAstoria 发布'
       : '由 SoLongAstoria 发布';
     document.getElementById('ftr').textContent = isEn
       ? 'A tooth-brushing coach for children aged 6–12.'
       : '面向 6–12 岁儿童的科学刷牙指导。';
+    document.getElementById('ftr-child').textContent = isEn
+      ? "Children's Privacy Policy" : '儿童隐私政策';
     document.getElementById('ftr-terms').textContent = isEn ? 'Terms of Service' : '服务条款';
     try { localStorage.setItem('brushee-lang', lang); } catch (e) {}
   }
