@@ -98,7 +98,7 @@
   <h1>Brushee · 牙刷刷</h1>
   <p class="sub" id="hdr-sub">Privacy Policy</p>
   <p class="dev" id="hdr-dev">Published by SoLongAstoria · 由 SoLongAstoria 发布</p>
-  <p class="meta" id="hdr-meta">Last updated: 4 December 2026</p>
+  <p class="meta" id="hdr-meta">Last updated: 11 December 2026</p>
 </header>
 
 <main>
@@ -120,7 +120,7 @@
         <li><strong>What it sees:</strong> the camera picture and the child's brushing motion.</li>
         <li><strong>Why:</strong> to find the face and the toothbrush, so the app can say which area to brush next and for how long.</li>
         <li><strong>Where it is processed:</strong> entirely <strong>on your device</strong>, by an on-device machine-learning model. Frames are analysed in memory and then discarded.</li>
-        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Frames are never recorded, never saved, never uploaded. The only network request the app makes is the HTTPS subscription check with the app store (Huawei AppGallery on HarmonyOS, Google Play on Android); it never includes camera frames or children's data.</li>
+        <li><strong>What leaves the device:</strong> <strong>nothing.</strong> Frames are never recorded, never saved, never uploaded. The Xiaomi HyperOS version has no internet permission and makes no network request at all. On HarmonyOS and Google Play Android versions, the only network request is the HTTPS subscription check with the app store (Huawei AppGallery or Google Play); it never includes camera frames or children's data.</li>
       </ul>
       <p>You can decline the camera at first launch and revoke it at any time in system settings. Without it, the live guidance is unavailable but the app still works.</p>
     </section>
@@ -148,26 +148,27 @@
         <tr><td>Toothbrush type (manual / electric)</td><td>To tune the motion-tracking sensitivity</td></tr>
         <tr><td>Brushing history (date, duration, star count, per-area coverage)</td><td>To build the progress report and streaks</td></tr>
         <tr><td>Reminder times, voice and language preferences</td><td>To make the app behave the way you set it</td></tr>
-        <tr><td>Whether an unlock code has been redeemed</td><td>So you don't have to enter it again</td></tr>
+        <tr><td>Whether an unlock code has been redeemed (HarmonyOS and Google Play versions)</td><td>So you don't have to enter it again</td></tr>
       </table>
       <p>This is kept in the app's private storage. Other apps cannot read it.</p>
 
       <h3>System backup</h3>
-      <p>The operating system may include app data in your phone's own backup (for example Huawei Cloud on HarmonyOS or Google Drive on Android), or in a device-to-device transfer when you change phones. <strong>This is a feature of your operating system, not something Brushee does</strong> — the data goes to <em>your</em> account, under <em>your</em> control, and we never see it. You can turn it off in the system settings.</p>
+      <p>The operating system may include app data in your phone's own backup (for example Huawei Cloud on HarmonyOS, Xiaomi Cloud on HyperOS, or Google Drive on Android), or in a device-to-device transfer when you change phones. <strong>This is a feature of your operating system, not something Brushee does</strong> — the data goes to <em>your</em> account, under <em>your</em> control, and we never see it. You can turn it off in the system settings.</p>
       <p>Only the data listed in the table above is included. Camera data never is, because none is ever stored in the first place.</p>
       <p><strong>Deleting it:</strong> in the Parent area (protected by a PIN) use "Delete all data" or delete a child's profile, or uninstall the app to erase everything at once. To also clear what went into a system backup, remove Brushee from your system backup settings.</p>
     </section>
 
     <section>
       <h2><span class="n">4</span>Subscriptions and payments</h2>
-      <p>Brushee offers an optional subscription. <strong>All payment is handled by the app store</strong> — Huawei AppGallery on HarmonyOS, Google Play on Android.</p>
+      <p><strong>Xiaomi HyperOS version:</strong> Brushee is <strong>free</strong>. Every feature is available without a purchase, subscription, account, or payment. The app contains no billing code and does not contact any app store.</p>
+      <p><strong>HarmonyOS and Google Play versions:</strong> Brushee offers an optional subscription. <strong>All payment is handled by the app store</strong> — Huawei AppGallery on HarmonyOS, Google Play on Android.</p>
       <ul>
         <li>We never see or receive your name, email address, card details, or any other payment information.</li>
         <li>The app asks the app store whether a valid subscription exists. It receives only a yes/no answer — it cannot identify <em>who</em> you are.</li>
         <li>The store's handling of your payment data is governed by <a href="https://consumer.huawei.com/cn/privacy/">Huawei's privacy statement</a> (HarmonyOS) or <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> (Android).</li>
         <li>You can view, manage or cancel your subscription at any time in Google Play → Subscriptions.</li>
       </ul>
-      <p>On HarmonyOS the app asks Huawei AppGallery about your subscription over HTTPS; on Android it asks Google Play. Neither request includes camera frames or children's information.</p>
+      <p>On HarmonyOS the app asks Huawei AppGallery about your subscription over HTTPS; on Android it asks Google Play. Neither request includes camera frames or children's information. The Xiaomi HyperOS version makes no such request.</p>
     </section>
 
     <section>
@@ -179,7 +180,7 @@
       <h2><span class="n">6</span>Children's privacy</h2>
       <p>Brushee is designed for children aged 6–12 and is meant to be set up by a parent or guardian.</p>
       <p>Because the app collects <strong>no personal information</strong> and transmits <strong>nothing off the device</strong>, there is no personal data for us — or anyone else — to hold about a child. The nickname, age and brushing history stay on your phone. We do not show advertising, we do not build profiles, and we do not share data with third parties.</p>
-      <p>Subscription settings and any unlock code are entered by an adult, behind a parental gate.</p>
+      <p>On HarmonyOS and Google Play versions, subscription settings and any unlock code are entered by an adult, behind a parental gate. The Xiaomi HyperOS version has no purchases or unlock codes.</p>
       <p><a href="children.html"><strong>Read the full Children's Privacy Policy →</strong></a></p>
     </section>
 
@@ -189,9 +190,9 @@
       <ul>
         <li><strong>System camera framework</strong> (HarmonyOS CameraKit / Android CameraX) — camera capture.</li>
         <li><strong>On-device vision and ML frameworks</strong> (HarmonyOS Core Vision Kit and MindSpore Lite / MediaPipe Tasks Vision on Android) — face and toothbrush detection.</li>
-        <li><strong>App-store billing</strong> (HarmonyOS IAP Kit / Google Play Billing) — checking whether a subscription is active.</li>
+        <li><strong>App-store billing</strong> (HarmonyOS IAP Kit / Google Play Billing) — checking whether a subscription is active. This component is not included in the Xiaomi HyperOS version.</li>
       </ul>
-      <p>None of them sends data anywhere on our behalf. The only network request is the subscription check described above.</p>
+      <p>None of them sends data anywhere on our behalf. On HarmonyOS and Google Play versions the only network request is the subscription check described above; the Xiaomi HyperOS version makes no network request.</p>
     </section>
 
     <section>
@@ -227,7 +228,7 @@
         <li><strong>看到什么：</strong>摄像头画面与孩子的刷牙动作。</li>
         <li><strong>用来做什么：</strong>定位面部与牙刷，从而告诉孩子下一步该刷哪里、还要刷多久。</li>
         <li><strong>在哪里处理：</strong>完全在<strong>你的设备上</strong>，由端侧机器学习模型处理。画面仅在内存中分析，随后即被丢弃。</li>
-        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。应用唯一的联网请求是向应用商店校验订阅状态（HarmonyOS 为华为应用市场，Android 为 Google Play，HTTPS），该请求不包含相机画面或儿童信息。</li>
+        <li><strong>什么会离开设备：</strong><strong>什么都没有。</strong>画面不会被录制、不会被保存、也不会被上传。小米澎湃版没有联网权限，也不会发起任何网络请求；HarmonyOS 与 Google Play 版唯一的联网请求是向应用商店校验订阅状态（华为应用市场或 Google Play，HTTPS），该请求不包含相机画面或儿童信息。</li>
       </ul>
       <p>你可以在首次启动时拒绝授权，也可以随时在系统设置中撤销。没有摄像头权限时，实时引导不可用，但应用仍可正常使用。</p>
     </section>
@@ -255,26 +256,27 @@
         <tr><td>牙刷类型（手动 / 电动）</td><td>调整动作识别的灵敏度</td></tr>
         <tr><td>刷牙记录（日期、时长、星数、各牙区覆盖）</td><td>生成进度报告与连刷统计</td></tr>
         <tr><td>提醒时间、语音与语言偏好</td><td>让应用按你的设置运行</td></tr>
-        <tr><td>是否已兑换过解锁码</td><td>免得你每次都要重新输入</td></tr>
+        <tr><td>是否已兑换过解锁码（HarmonyOS 与 Google Play 版）</td><td>免得你每次都要重新输入</td></tr>
       </table>
       <p>这些数据存放在应用的私有目录中，其他应用无法读取。</p>
 
       <h3>关于系统备份</h3>
-      <p>操作系统可能会把应用数据纳入<strong>手机自己的备份</strong>（例如 HarmonyOS 上的华为云空间、Android 上的 Google Drive），或在你换手机时随<strong>设备间直传</strong>一起搬过去。<strong>这是操作系统的功能，不是牙刷刷在上传</strong> —— 数据进的是<strong>你自己的</strong>账号，由<strong>你自己</strong>掌控，我们永远看不到。你可以在系统设置中关闭它。</p>
+      <p>操作系统可能会把应用数据纳入<strong>手机自己的备份</strong>（例如 HarmonyOS 上的华为云空间、小米澎湃上的小米云服务、Android 上的 Google Drive），或在你换手机时随<strong>设备间直传</strong>一起搬过去。<strong>这是操作系统的功能，不是牙刷刷在上传</strong> —— 数据进的是<strong>你自己的</strong>账号，由<strong>你自己</strong>掌控，我们永远看不到。你可以在系统设置中关闭它。</p>
       <p>进备份的只有上面表格里列出的数据。相机画面永远不在其中，因为压根就没有被保存过。</p>
       <p><strong>如何删除：</strong>在家长页（有 PIN 保护）使用「清除所有数据」，或删除某个宝宝的档案；卸载应用则会一次性清除全部数据。若还想清掉已进入系统备份的部分，请在系统备份设置中把牙刷刷移除。</p>
     </section>
 
     <section>
       <h2><span class="n">4</span>订阅与付款</h2>
-      <p>牙刷刷提供可选的订阅。<strong>所有付款都由应用商店处理</strong> —— HarmonyOS 上为华为应用市场，Android 上为 Google Play。</p>
+      <p><strong>小米澎湃版：</strong>牙刷刷<strong>全部功能免费</strong>，无需购买、订阅、注册账号或付款。应用里没有任何计费代码，也不会联系任何应用商店。</p>
+      <p><strong>HarmonyOS 与 Google Play 版：</strong>牙刷刷提供可选的订阅。<strong>所有付款都由应用商店处理</strong> —— HarmonyOS 上为华为应用市场，Android 上为 Google Play。</p>
       <ul>
         <li>我们不会看到或收到你的姓名、邮箱、银行卡信息或任何其他付款信息。</li>
         <li>应用只是向应用商店询问是否存在有效订阅，得到的仅仅是「是 / 否」，<strong>无法识别你是谁</strong>。</li>
         <li>应用商店对付款数据的处理适用 <a href="https://consumer.huawei.com/cn/privacy/">华为隐私声明</a>（HarmonyOS）或 <a href="https://policies.google.com/privacy">Google 隐私政策</a>（Android）。</li>
         <li>你可以随时在 Google Play → 订阅 中查看、管理或取消订阅。</li>
       </ul>
-      <p>HarmonyOS 上应用通过 HTTPS 向华为应用市场查询订阅状态，Android 上向 Google Play 查询。两者都不包含相机画面或儿童信息。</p>
+      <p>HarmonyOS 上应用通过 HTTPS 向华为应用市场查询订阅状态，Android 上向 Google Play 查询。两者都不包含相机画面或儿童信息；小米澎湃版不会发起这类请求。</p>
     </section>
 
     <section>
@@ -286,7 +288,7 @@
       <h2><span class="n">6</span>儿童隐私</h2>
       <p>牙刷刷面向 6–12 岁儿童设计，应由家长或监护人完成设置。</p>
       <p>由于本应用<strong>不收集任何个人信息</strong>、也<strong>不向设备外传输任何数据</strong>，我们（或任何第三方）都不持有关于孩子的个人数据。昵称、年龄与刷牙记录都留在你的手机上。我们不展示广告、不做用户画像、不与第三方共享数据。</p>
-      <p>订阅设置与解锁码的输入都由大人在「家长门」之后完成。</p>
+      <p>HarmonyOS 与 Google Play 版的订阅设置和解锁码输入由大人在「家长门」之后完成；小米澎湃版没有购买或解锁码。</p>
       <p><a href="children.html"><strong>阅读完整的《儿童隐私政策》→</strong></a></p>
     </section>
 
@@ -296,9 +298,9 @@
       <ul>
         <li><strong>系统相机框架</strong>（HarmonyOS CameraKit / Android CameraX）—— 摄像头采集。</li>
         <li><strong>端侧视觉与机器学习框架</strong>（HarmonyOS Core Vision Kit、MindSpore Lite / Android MediaPipe Tasks Vision）—— 人脸与牙刷检测。</li>
-        <li><strong>应用商店内购</strong>（HarmonyOS IAP Kit / Google Play Billing）—— 查询订阅是否有效。</li>
+        <li><strong>应用商店内购</strong>（HarmonyOS IAP Kit / Google Play Billing）—— 查询订阅是否有效。小米澎湃版不包含这个组件。</li>
       </ul>
-      <p>它们都不会代我们向任何地方发送数据；应用唯一的外发请求就是上面提到的订阅校验。</p>
+      <p>它们都不会代我们向任何地方发送数据；HarmonyOS 与 Google Play 版唯一的外发请求是上面提到的订阅校验，小米澎湃版不会发起任何网络请求。</p>
     </section>
 
     <section>
@@ -335,8 +337,8 @@
     document.documentElement.lang = isEn ? 'en' : 'zh-CN';
     document.getElementById('hdr-sub').textContent = isEn ? 'Privacy Policy' : '隐私政策';
     document.getElementById('hdr-meta').textContent = isEn
-      ? 'Last updated: 4 December 2026'
-      : '最后更新：2026 年 12 月 4 日';
+      ? 'Last updated: 11 December 2026'
+      : '最后更新：2026 年 12 月 11 日';
     document.getElementById('hdr-dev').textContent = isEn
       ? 'Published by SoLongAstoria · 由 SoLongAstoria 发布'
       : '由 SoLongAstoria 发布';
