@@ -98,7 +98,7 @@
   <h1>Brushee · 牙刷刷</h1>
   <p class="sub" id="hdr-sub">Privacy Policy</p>
   <p class="dev" id="hdr-dev">Published by SoLongAstoria · 由 SoLongAstoria 发布</p>
-  <p class="meta" id="hdr-meta">Last updated: 11 December 2026</p>
+  <p class="meta" id="hdr-meta">Last updated: 26 December 2026</p>
 </header>
 
 <main>
@@ -172,8 +172,15 @@
     </section>
 
     <section>
-      <h2><span class="n">5</span>Notifications</h2>
-      <p>If you set brushing reminders, Brushee schedules a local notification at those times. Reminders are generated on the device; nothing is sent anywhere.</p>
+      <h2><span class="n">5</span>Notifications and brushing reminders</h2>
+      <p>Brushee's brushing reminders are generated entirely on your device; nothing is sent anywhere. The default reminder times are 07:30 in the morning and 20:00 in the evening and can be changed in the Parents page; the nudge reminder (about 45 minutes after the evening reminder) and the weekly parents' summary (Sunday evening) can be turned on or off there.</p>
+      <ul>
+        <li><strong>What it does and why:</strong> only after you explicitly set or adjust reminders in the Parents page (changing a reminder time, or toggling the nudge / weekly switches) does Brushee schedule local alarms with Android's system alarm (AlarmManager). At the times you set, the system wakes Brushee briefly to post a local notification reminding your child to brush, or telling you the weekly summary is ready.</li>
+        <li><strong>Why waking the app is necessary:</strong> Android can only deliver a scheduled local notification by briefly starting the app's receiver. This is the minimum wake-up needed to deliver a reminder you asked for.</li>
+        <li><strong>Rules:</strong> each reminder fires at most once per day (or once per week for the weekly summary) at the time you set, and is then rescheduled for the next day/week. Brushee does not listen for boot broadcasts, does not start itself after you exit it, and does not wake other apps. If you never set or adjust reminders, no alarms are scheduled at all. You can change reminder times or turn off the nudge/weekly switches at any time in the Parents page, or turn off Brushee's notifications in Android Settings if you do not want to receive them.</li>
+        <li><strong>After a restart:</strong> Android clears scheduled alarms when the phone restarts. The next time you open Brushee, it reschedules the reminders you had set, based on your saved settings.</li>
+        <li><strong>Data:</strong> reminders are created on your device; no data is collected or uploaded. The Xiaomi HyperOS version declares no internet permission.</li>
+      </ul>
     </section>
 
     <section>
@@ -192,7 +199,7 @@
         <li><strong>On-device vision and ML frameworks</strong> (HarmonyOS Core Vision Kit and MindSpore Lite / MediaPipe Tasks Vision on Android) — face and toothbrush detection.</li>
         <li><strong>App-store billing</strong> (HarmonyOS IAP Kit / Google Play Billing) — checking whether a subscription is active. This component is not included in the Xiaomi HyperOS version.</li>
       </ul>
-      <p>None of them sends data anywhere on our behalf. On HarmonyOS and Google Play versions the only network request is the subscription check described above; the Xiaomi HyperOS version makes no network request.</p>
+      <p>None of them sends data anywhere on our behalf. On HarmonyOS and Google Play versions the only network request is the subscription check described above; the Xiaomi HyperOS version makes no network request, and MediaPipe's optional usage-statistics uploader has been removed from that version.</p>
     </section>
 
     <section>
@@ -280,8 +287,15 @@
     </section>
 
     <section>
-      <h2><span class="n">5</span>通知</h2>
-      <p>如果你设置了刷牙提醒，牙刷刷会在相应时间发出本地通知。提醒完全在设备上生成，不涉及任何数据传输。</p>
+      <h2><span class="n">5</span>通知与刷牙提醒</h2>
+      <p>牙刷刷的刷牙提醒完全在设备上生成，不涉及任何数据传输。默认提醒时间为早上 07:30、晚上 20:00，可在家长页修改；补刷提醒（晚间提醒约 45 分钟后）与每周家长周报（周日傍晚）可在家长页开启或关闭。</p>
+      <ul>
+        <li><strong>场景与目的：</strong>只有你在家长页主动设置或调整过提醒（修改提醒时间，或切换补刷/周报开关）后，牙刷刷才会用系统闹钟（AlarmManager）在本机安排本地提醒。到设定时间时，系统会短暂唤醒应用以发出本地通知，提醒孩子刷牙或告知家长周报已生成。</li>
+        <li><strong>为什么需要唤醒应用（必要性）：</strong>Android 要发出你设定的本地通知，必须短暂启动应用的提醒接收器；这是送达提醒所必需的最低限度唤醒。</li>
+        <li><strong>规则：</strong>每条提醒每天（周报为每周）只在设定时间触发一次，随后顺延到次日/下周。牙刷刷不监听开机广播，不会在你退出应用后自行启动，也不会唤醒其他应用；如果你从未设置或调整过提醒，不会安排任何闹钟。你可以随时在家长页修改提醒时间，或关闭补刷提醒/周报提醒开关；如不希望收到通知，也可在系统设置中关闭本应用的通知权限。</li>
+        <li><strong>手机重启后：</strong>Android 会在重启时清空已排期的闹钟；下次打开牙刷刷时，会按你保存的设置自动重新排上你设置过的提醒。</li>
+        <li><strong>数据：</strong>提醒完全在你的设备上生成，不收集、不上传任何数据；小米澎湃版本未声明联网权限。</li>
+      </ul>
     </section>
 
     <section>
@@ -300,7 +314,7 @@
         <li><strong>端侧视觉与机器学习框架</strong>（HarmonyOS Core Vision Kit、MindSpore Lite / Android MediaPipe Tasks Vision）—— 人脸与牙刷检测。</li>
         <li><strong>应用商店内购</strong>（HarmonyOS IAP Kit / Google Play Billing）—— 查询订阅是否有效。小米澎湃版不包含这个组件。</li>
       </ul>
-      <p>它们都不会代我们向任何地方发送数据；HarmonyOS 与 Google Play 版唯一的外发请求是上面提到的订阅校验，小米澎湃版不会发起任何网络请求。</p>
+      <p>它们都不会代我们向任何地方发送数据；HarmonyOS 与 Google Play 版唯一的外发请求是上面提到的订阅校验，小米澎湃版不会发起任何网络请求，并且已移除 MediaPipe 自带的联网统计上报组件。</p>
     </section>
 
     <section>
@@ -337,8 +351,8 @@
     document.documentElement.lang = isEn ? 'en' : 'zh-CN';
     document.getElementById('hdr-sub').textContent = isEn ? 'Privacy Policy' : '隐私政策';
     document.getElementById('hdr-meta').textContent = isEn
-      ? 'Last updated: 11 December 2026'
-      : '最后更新：2026 年 12 月 11 日';
+      ? 'Last updated: 26 December 2026'
+      : '最后更新：2026 年 12 月 26 日';
     document.getElementById('hdr-dev').textContent = isEn
       ? 'Published by SoLongAstoria · 由 SoLongAstoria 发布'
       : '由 SoLongAstoria 发布';
